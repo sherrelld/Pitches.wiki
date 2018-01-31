@@ -8,12 +8,13 @@ These are my four pitches.
 [US Census Data](https://drive.google.com/file/d/1cooGRw8s2PeVyDE6WEA5mmdkop3wqQ8n/view)
 
 
-# II. Here's Where Hispanic Professionals are Gaining Ground in Tech.  
-A dive into small increases over time in the information and tech sectors of Hispanic populations according to labor statistics. 
+# II. Can Trenton, New Jersey's Quest to Become a Small-City Tech Hub Turn Around Racial Disparity and Equity?
 
+The City of Trenton, once the capital of the United States, was named a tech hire city by the Obama administration. Along with this moniker, several leading organizations promised to work with the office of economic development to train up to 150 people out of the city's population of less than 90,000, in high-tech and manufacturing jobs to become part of the growing class of 21st Century workers. Met with a dismal unemployment rate, disproportionately affecting its population of majority African American residents, Trenton has a tough road ahead. Considering that not many minority groups are in this field (many are in services field), an initiative like this could prove to establish an opportunity for the city turn around its storied past for minorities who haven't fared well since the once booming town began to decline once jobs went overseas. 
 
-BLS Demographics
-[2014](https://www.bls.gov/opub/reports/race-and-ethnicity/archive/labor-force-characteristics-by-race-and-ethnicity-2014.pdf), [2015](https://www.bls.gov/cps/aa2015/cpsaat18.pdf), [2016](https://www.bls.gov/opub/reports/race-and-ethnicity/2016/pdf/home.pdf)
+Data:
+[BLS-unemployment](https://datausa.io/profile/geo/trenton-nj/)
+
 
 # III. What’s Happening to Charlotte’s Black Computer Science Talent? 
 
